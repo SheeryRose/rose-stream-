@@ -71,3 +71,90 @@ header h1 {
   font-size: 0.75rem;
   color: #9ca3af;
 }
+
+.search-input {
+  padding: 9px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #2a2a2a;
+  color: #fff;
+  font-size: 0.9rem;
+  width: 260px;
+}
+
+.search-input:focus {
+  outline: none;
+  background: #333;
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+}
+
+.search-label {
+  padding: 16px 24px 0;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+.movie-detail {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.back-btn {
+  color: #e11d48;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.detail-content {
+  display: flex;
+  gap: 30px;
+  background: #1a1a1a;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.detail-poster {
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.detail-info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.detail-year {
+  color: #9ca3af;
+  margin-bottom: 14px;
+  font-size: 0.9rem;
+}
+
+.detail-overview {
+  color: #d1d5db;
+  line-height: 1.6;
+  margin-bottom: 14px;
+  font-size: 0.9rem;
+}
+
+.detail-info p {
+  margin-bottom: 8px;
+  font-size: 0.88rem;
+  color: #9ca3af;
+}
+
+.detail-info strong {
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .detail-content {
+    flex-direction: column;
+  }
+}
